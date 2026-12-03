@@ -30,3 +30,29 @@
 .hero-visual .real-photo{object-position:44% center}@media(max-width:760px){.hero-visual .real-photo{object-position:43% center}}
 
 .gallery-more{margin-top:22px}.gallery-more .photo-large{min-height:640px}.gallery-more .photo-large .real-photo{object-position:center}.gallery-more .photo-slot:not(.photo-large){min-height:309px}@media(max-width:760px){.gallery-more .photo-large{min-height:460px}.gallery-more .photo-slot:not(.photo-large){min-height:265px}}
+
+.professional-profile {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 180px) minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+}
+.professional-portrait {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+.professional-specialties {
+    margin: 12px 0 0;
+    padding-inline-start: 18px;
+    color: #526b69;
+    font-size: 14px;
+    line-height: 1.55;
+}
+@media (max-width: 540px) {
+    .professional-profile {
+        grid-template-columns: minmax(0, 96px) minmax(0, 1fr);
+        gap: 14px;
+    }
+}
