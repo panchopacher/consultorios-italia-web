@@ -41,7 +41,12 @@
 .professional-portrait {
     width: 100%;
     height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
     border-radius: 4px;
+}
+#mariela-gonzalez-garmendia .professional-portrait {
+    object-position: center 65%;
 }
 .professional-profile p {
     font-size: 15px;
