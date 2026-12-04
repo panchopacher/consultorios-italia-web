@@ -43,11 +43,14 @@
     height: auto;
     border-radius: 4px;
 }
+.professional-profile p {
+    font-size: 15px;
+}
 .professional-specialties {
     margin: 12px 0 0;
     padding-inline-start: 18px;
     color: #526b69;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.55;
 }
 @media (max-width: 540px) {
