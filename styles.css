@@ -64,3 +64,4 @@
         gap: 14px;
     }
 }
+.gallery-portrait{width:min(100%,420px);aspect-ratio:3/4;margin:22px auto 0}
